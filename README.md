@@ -12,6 +12,15 @@
 
 ---
 
+## Highlights
+
+- **Full module lifecycle.** Draft, review, approved, active, archived, with versioned release artifacts and per-environment deployments.
+- **Rollback and audit.** Failed deployments can roll back to the last good version, and every action writes an audit record.
+- **Infrastructure as code.** Terraform provisions the VPC (public and private subnets), EC2, RDS PostgreSQL in private subnets, an encrypted versioned S3 bucket, IAM roles and CloudWatch alarms. Access is through SSM, with no SSH.
+- **Engineering hygiene.** Pytest suite, GitHub Actions CI, Dependabot, and issue and pull request templates.
+
+---
+
 ## 1. Project Purpose
 
 CloudModX is an Internal Developer Platform for registering, versioning, packaging, deploying and auditing software modules. It gives developers and platform engineers one dashboard to manage module lifecycles, store release artifacts in Amazon S3 (or on local disk during development), track deployments per environment, and roll back to the last good version when a deployment fails.
